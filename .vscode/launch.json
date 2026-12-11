@@ -8,7 +8,7 @@
             "type": "node",
             "request": "launch",
             "runtimeVersion": "22.18.0",
-            "name": "Start",
+            "name": "Start docusaurus server",
             "skipFiles": [
                 "<node_internals>/**"
             ],
